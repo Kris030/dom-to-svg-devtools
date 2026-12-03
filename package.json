@@ -1,0 +1,17 @@
+{
+  "name": "dom-to-svg-devtools",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.js && wl-copy < bundle.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dom-to-svg": "^0.12.2",
+    "esbuild": "^0.28.1"
+  }
+}
