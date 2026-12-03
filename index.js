@@ -5,7 +5,10 @@ window.domToSvg = domToSvg;
 window.getSelectedRect = async (viewLines) => {
     const doc = document.querySelector('.monaco-editor').getAttribute('data-uri');
     const sel = await (await fetch(`https://localhost:3000/selection?confirmInFile=${doc}`, { method: 'GET' })).text();
-    const cont = [...(viewLines ?? document.querySelector('.view-lines')).children].sort((l1, l2) => l1.style.top.substring(0, l1.style.top.length - 2) - l2.style.top.substring(0, l2.style.top.length - 2)).map(c => c.textContent).join('\n');
+    const cont = [...(viewLines ?? document.querySelector('.view-lines')).children]
+        .sort((l1, l2) => l1.style.top.substring(0, l1.style.top.length - 2) - l2.style.top.substring(0, l2.style.top.length - 2))
+        .map(c => c.textContent)
+        .join('\n');
     const idx = cont.indexOf(sel);
 
     console.log(cont);
