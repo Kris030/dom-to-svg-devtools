@@ -12,6 +12,6 @@
   "type": "commonjs",
   "dependencies": {
     "dom-to-svg": "^0.12.2",
-    "esbuild": "^0.28.1"
+    "esbuild": "^0.28.2"
   }
 }
