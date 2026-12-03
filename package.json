@@ -1,17 +1,22 @@
 {
-  "name": "dom-to-svg-devtools",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "build": "node build.js && wl-copy < bundle.js"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "dependencies": {
-    "dom-to-svg": "^0.12.2",
-    "esbuild": "^0.28.2"
-  }
+    "name": "dom-to-svg-devtools",
+    "version": "1.0.0",
+    "description": "",
+    "main": "copy-server.ts",
+    "scripts": {
+        "build": "node build.js",
+        "copy-src": "npm run build && wl-copy < out/to-devtools.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "dependencies": {
+        "dom-to-svg": "^0.12.2",
+        "esbuild": "^0.28.2"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.11",
+        "typescript": "^7.0.2"
+    }
 }
